@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Private documents (résumé/cover letter sources): never deploy or commit
+private/
+
+# Local env (EmailJS keys; Supabase keys later). Copy .env.example to .env
+.env
+.env.*
+!.env.example

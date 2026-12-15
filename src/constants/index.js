@@ -1,286 +1,204 @@
-const navLinks = [
-  {
-    name: "Work",
-    link: "#work",
-  },
-  {
-    name: "Experience",
-    link: "#experience",
-  },
-  {
-    name: "Skills",
-    link: "#skills",
-  },
-  {
-    name: "Achievements",
-    link: "#achievements",
-  },
-];
+// Content source of truth: public/documents/Anas_Resume.pdf (Dec 2026)
 
-const documents = [
-{
-title: "Resume",
-description: "Professional resume",
-file: "documents/Anas_Resume.pdf",
-},
-{
-title: "Bharti Airtel Certification",
-description: "Experience Letter from Bharti Airtel Ltd.",
-file: "documents/airtel_internship.pdf",
-},
-{
-title: "LTIMindtree Certification",
-description: "Internship Certificate from LTIMindtree",
-file: "documents/Mindtree_certificate.pdf",
-},
-{
-title: "AWS Data Analytics",
-description: "Internship certificate from AWS",
-file: "documents/AWS_Data_Analytics.pdf",
-},
-{
-title: "AWS Cloud Foundation",
-description: "Internship certificate from AWS",
-file: "documents/AWS_Cloud_Foundation.pdf",
-},
-{
-title: "AWS Cloud Architect",
-description: "Internship certificate from AWS",
-file: "documents/AWS_Cloud_Architect.pdf",
-},
-{
-title: "Cybersecurity Essentials",
-description: "Cisco certified Cybersecurity Essentials certificate",
-file: "documents/Cybersecurity.pdf",
-},
-];
-
-const words = [
-  { text: "Ideas", imgPath: "images/ideas.svg" },
-  { text: "Concepts", imgPath: "images/concepts.svg" },
-  { text: "Designs", imgPath: "images/designs.svg" },
-  { text: "Code", imgPath: "images/code.svg" },
-  { text: "Ideas", imgPath: "images/ideas.svg" },
-  { text: "Concepts", imgPath: "images/concepts.svg" },
-  { text: "Designs", imgPath: "images/designs.svg" },
-  { text: "Code", imgPath: "images/code.svg" },
-];
-
-const counterItems = [
-  { value: 2, suffix: "+", label: "Years of Experience" },
-  { value: 2, suffix: "+", label: "Companies" },
-  { value: 10, suffix: "+", label: "Completed Projects" },
-  { value: 90, suffix: "%", label: "Client Retention Rate" },
-];
-
-const logoIconsList = [
-  {
-    imgPath: "images/logos/company-logo-9.png",
-  },
-  {
-    imgPath: "images/logos/logo3.png",
-  },
-  {
-    imgPath: "images/logos/company-logo-4.png",
-  },
-  {
-    imgPath: "images/logos/logo2.png",
-  },
-  {
-    imgPath: "images/logos/logo5.png",
-  },
-  {
-    imgPath: "images/logos/logo_44.png",
-  },
-  {
-    imgPath: "images/logos/logo_8.png",
-  },
-  {
-    imgPath: "images/logos/company-logo-5.png",
-  },
-];
-
-const abilities = [
-  {
-    imgPath: "images/seo.png",
-    title: "Quality Focus",
-    desc: "Delivering high-quality results while maintaining attention to every detail.",
-  },
-  {
-    imgPath: "images/chat.png",
-    title: "Reliable Communication",
-    desc: "Keeping you updated at every step to ensure transparency and clarity.",
-  },
-  {
-    imgPath: "images/time.png",
-    title: "On-Time Delivery",
-    desc: "Making sure projects are completed on schedule, with quality & attention to detail.",
-  },
-];
-
-const techStackImgs = [
-  {
-    name: "React Developer",
-    imgPath: "images/logos/react.png",
-  },
-  {
-    name: "Python Developer",
-    imgPath: "images/logos/python.svg",
-  },
-  {
-    name: "Backend Developer",
-    imgPath: "images/logos/node.png",
-  },
-  {
-    name: "Interactive Developer",
-    imgPath: "images/logos/java.png",
-  },
-  {
-    name: "Project Manager",
-    imgPath: "images/logos/git.svg",
-  },
-];
-
-const techStackIcons = [
-  {
-    name: "React Developer",
-    modelPath: "models/react_logo-transformed.glb",
-    scale: 1,
-    rotation: [0, 0, 0],
-  },
-  {
-    name: "Python Developer",
-    modelPath: "models/python-transformed.glb",
-    scale: 0.8,
-    rotation: [0, 0, 0],
-  },
-   {
-    name: "Java Developer",
-    modelPath: "models/java.glb",
-    scale: 1.2,
-    rotation: [0, 0, 0],
-  },
-  {
-    name: "Backend Developer",
-    modelPath: "models/node-transformed.glb",
-    scale: 5,
-    rotation: [0, -Math.PI / 2, 0],
-  },
-  {
-    name: "Version Control",
-    modelPath: "models/git-svg-transformed.glb",
-    scale: 0.05,
-    rotation: [0, -Math.PI / 4, 0],
-  },
-];
-
-const expCards = [
-  {
-    review:
-      "Anas brought creativity and technical expertise to the team, significantly improving our application performance. His work has been invaluable in delivering faster and efficient experiences.",
-    imgPath: "images/exp1.png",
-    logoPath: "images/logo_exp_3.png",
-    title: "Full Stack Developer",
-    date: "November 2023 - Present",
-    tech: ['Python','Java','React-Native', 'NodeJs','WebRTC', 'Socket.IO','MongoDB'],
-    responsibilities: [
-      "Engineered and fine-tuned a multilingual translation model using Meta’s NLLB-200 and Google's Madlad-400 pre-tuned models.",
-      "Achieved 92% accuracy across 12 languages and improving model performance by 18% BLEU score.",
-      "Implemented Byte Pair Encoding (BPE) data compression technique for subword tokenization in NLP.",
-      "Built cross-platform mobile apps using React Native, integrating with nodeJs, socketIO and webRTC backend services.",
-      "Improved app performance and user experience through code optimization and testing.",
-      "Coordinated with the product team to implement features based on feedback.",
-      "Used FastAPI and ReactJs for full end-to-end delivery to the client.",
-      "Developed fully functional cross-platform calling and messaging app in React Native.",
-      "Integrated WebRTC and SocketIO with Stun-Turn Server for smooth communication.",
-      "Implemented P2P and Group calling upto 8 people",
-    ],
-  },
-  {
-    review:
-      "Anas emerged as the 'Star Performer' with outstanding performance exhibited during IGNITE-2023 program with LTIMindtree.",
-    imgPath: "images/exp_2.png",
-    logoPath: "images/logo_exp_2.png",
-    title: "Graduate Engineer Trainee",
-    date: "Februray 2023 - November 2023",
-    tech: ['Java','SpringBoot','MySQL', 'React Js'],
-    responsibilities: [
-      "Developed a full stack Document Vault web app using ReactJs and NodeJs.",
-      "Implemented Authentication and Authorization using JWT and secure transmission of data through network using TLS and SSL","Implemented middlewares for verification of requests and User Based Authorization.",
-      "Worked with backend engineers to integrate APIs seamlessly with the frontend.",
-    ],
-  },
-  {
-    review:
-      "Anas’ work in Bharti Airtel Ltd. brought a high level of quality and efficiency. We appreciate his efforts towards the working on creating a framework for assessing third parties & meet our product goals.",
-    imgPath: "images/exp_3.png",
-    logoPath: "images/logo_exp_1.png",
-    title: "Associate Software Engineer",
-    date: "August 2022 - February 2023",
-    tech: ['Java8','Oracle Weblogic', 'MySQL','SpringBoot', 'React Js', 'Docker'],
-    responsibilities: [
-      "Developed and deployed RESTful APIs using Java, Spring Boot, and Hibernate, enhancing backend performance by 35%.",
-      "Advanced and automated handling of 1M+ daily user requests with robust, scalable architecture.",
-      "Implemented secure microservices solutions with Spring Security and optimized Hibernate configurations, reducing system downtime by 20% and improving query efficiency by 30%.",
-      "Integrated Netflix Eureka Service Discovery for continous monitoring of services.",
-      "Implemented Flyway for database migration."
-    ],
-  },
-];
-
-const expLogos = [
-  {
-    name: "logo1",
-    imgPath: "images/logo1.png",
-  },
-  {
-    name: "logo2",
-    imgPath: "images/logo2.png",
-  },
-  {
-    name: "logo3",
-    imgPath: "images/logo3.png",
-  },
-];
-
-const socialImgs = [
-  {
-    name: "insta",
-    url: "https://www.instagram.com/anasyar_khan",
-    imgPath: "images/insta.png",
-  },
-  {
-    name: "fb",
-    url: "https://www.facebook.com/anas.yarkhan.3/",
-    imgPath: "images/fb.png",
-  },
-  {
-    name: "x",
-    url: "https://www.x.com/anas10051",
-    imgPath: "images/x.png",
-  },
-  {
-    name: "linkedin",
-    url: "https://www.linkedin.com/in/anas-khan-0594471b7",
-    imgPath: "images/linkedin.png",
-  },
-  {
-    name: "github",
-    url: "https://www.github.com/anas7310",
-    imgPath: "images/github.png",
-  }
-];
-
-export {
-  words,
-  abilities,
-  logoIconsList,
-  counterItems,
-  expCards,
-  expLogos,
-  socialImgs,
-  techStackIcons,
-  techStackImgs,
-  navLinks,
-  documents
+export const profile = {
+  name: "Anas Yar Khan",
+  role: "Full Stack Developer",
+  location: "Doha, Qatar",
+  focus: "AI agents & RAG · Integrations · Full-stack web",
+  since: 2022,
+  email: "yarkhananas25@gmail.com",
+  resume: "documents/Anas_Resume.pdf",
+  github: "https://github.com/anas7310",
+  linkedin: "https://linkedin.com/in/anas-khan-0594471b7",
+  // Profile card. Set photo to an image in public/images (e.g. "images/profile.webp");
+  // until then the card shows a monogram.
+  photo: "images/profile.webp",
+  experience: "3+ years",
+  summary:
+    "Full stack developer building web apps, microservices and AI-powered tools: LLM agents, RAG and OCR pipelines in production, plus integrations and workflow automation on GCP.",
+  keySkills: [
+    { icon: "ai", label: "AI agents & RAG", detail: "LangGraph · Qdrant · OCR" },
+    { icon: "stack", label: "Full-stack web", detail: "React · Node.js · FastAPI" },
+    { icon: "plug", label: "APIs & integrations", detail: "REST · GraphQL · Webhooks" },
+    { icon: "flow", label: "Workflow automation", detail: "Apps Script · GCP" },
+  ],
 };
+
+export const navLinks = [
+  { name: "Work", link: "#work" },
+  { name: "Experience", link: "#experience" },
+  { name: "Stack", link: "#stack" },
+  { name: "Credentials", link: "#credentials" },
+];
+
+export const heroFacts = [
+  ["3+ yrs", "shipping production software"],
+  ["8+", "internal apps & services built"],
+  ["~60%", "faster API responses"],
+];
+
+export const marqueeItems = [
+  "React",
+  "Node.js",
+  "TypeScript",
+  "FastAPI",
+  "Spring Boot",
+  "LangGraph",
+  "RAG",
+  "Qdrant",
+  "PaddleOCR",
+  "PostgreSQL",
+  "GraphQL",
+  "WebRTC",
+  "Docker",
+  "GCP",
+];
+
+// slides: what the project carousel shows.
+//   { type: "browser", src, alt, url } screenshot in a browser frame
+//   { type: "phone", src, alt }        screenshot in a phone frame
+//   { type: "image", src, alt }        plain image
+//   { type: "mock", mock, alt }        animated illustration (rag | approval | ocr | call), labelled as such
+// stage: background of the carousel stage (paper | ink | accent)
+export const projects = [
+  {
+    id: "01",
+    title: "Zawja Stores",
+    kind: "E-commerce platform",
+    status: "Live",
+    href: "https://zawjastores.vercel.app",
+    stage: "paper",
+    summary:
+      "A live full-stack store for a Qatar fashion brand serving 1,000+ users, with JWT auth, secure HTTP headers and cash-on-delivery order management across Qatar.",
+    tags: ["React", "Node.js", "TypeScript", "MongoDB"],
+    slides: [
+      { type: "browser", src: "images/projects/zawja-hero.webp", alt: "Zawja Stores home page", url: "zawjastores.vercel.app" },
+      { type: "browser", src: "images/projects/zawja-featured.webp", alt: "Featured collections carousel", url: "zawjastores.vercel.app" },
+      { type: "phone", src: "images/projects/zawja-mobile.webp", alt: "Zawja Stores on a phone" },
+      { type: "browser", src: "images/projects/zawja-collections.webp", alt: "Curated collections grid", url: "zawjastores.vercel.app" },
+    ],
+  },
+  {
+    id: "02",
+    title: "Knowledge & Support Agents",
+    kind: "AI agents · RAG",
+    status: "In production",
+    stage: "ink",
+    summary:
+      "An on-premise WhatsApp knowledge assistant and a support-ticket agent that drafts replies for human approval, cutting drafting time by about 40%.",
+    tags: ["LangGraph", "Qdrant", "Kafka", "Python"],
+    slides: [
+      { type: "mock", mock: "rag", alt: "Illustration: the knowledge assistant answering with a cited source" },
+      { type: "mock", mock: "approval", alt: "Illustration: a support reply drafted by the agent, waiting for approval" },
+    ],
+  },
+  {
+    id: "03",
+    title: "Document Intelligence Pipeline",
+    kind: "OCR · Vision LLM",
+    status: "In production",
+    stage: "accent",
+    summary:
+      "Routes scanned files to text extraction, email analysis and multilingual translation across internal portals.",
+    tags: ["PaddleOCR", "Qwen2.5-VL", "FastAPI"],
+    slides: [{ type: "mock", mock: "ocr", alt: "Illustration: a scanned document read and routed by the pipeline" }],
+  },
+  {
+    id: "04",
+    title: "Real-time Messenger",
+    kind: "Chat · Audio & video calls",
+    status: "In production",
+    stage: "paper",
+    summary: "An on-premise messenger with audio and video calling for 50+ users.",
+    tags: ["React Native", "Socket.IO", "WebRTC"],
+    slides: [
+      { type: "image", src: "images/projects/messenger.webp", alt: "Messenger app chat screen and its stack" },
+      { type: "mock", mock: "call", alt: "Illustration: a group video call in the messenger" },
+    ],
+  },
+];
+
+export const metrics = [
+  { value: 60, prefix: "~", suffix: "%", label: "Faster API responses after SQL, stored-procedure and N+1 fixes" },
+  { value: 40, prefix: "~", suffix: "%", label: "Less time drafting support replies with an AI agent" },
+  { value: 15, prefix: "~", suffix: " hrs", label: "Of manual work saved every week with Apps Script automation" },
+  { value: 1000, suffix: "+", label: "Users on Zawja Stores, live in Qatar" },
+];
+
+export const experience = [
+  {
+    period: "Nov 2023 — Present",
+    company: "GlobalTech Technologies",
+    place: "Doha, Qatar",
+    role: "Full Stack Developer",
+    logo: "images/logos/globaltech.webp",
+    tech: ["React", "Node.js", "FastAPI", "Spring Boot", "LangGraph", "Qdrant", "PostgreSQL", "GCP", "Docker"],
+    highlights: [
+      "Designed, built and maintain 8+ internal web apps and microservices in React, Node.js, FastAPI and Spring Boot, turning business process maps into software.",
+      "Built AI agents and RAG apps with LangGraph, Qdrant and Kafka, including a WhatsApp knowledge assistant and a support agent that cut drafting time by ~40%.",
+      "Engineered an OCR document-intelligence pipeline (PaddleOCR, Qwen2.5-VL, FastAPI) for extraction, email analysis and translation.",
+      "Automated 10+ workflows with Google Apps Script across Workspace and GCP, saving ~15 hours a week.",
+      "Connected 5+ platforms with REST, GraphQL and webhook integrations, and shipped a real-time messenger with calling for 50+ users.",
+      "Cut API response times by ~60% with optimized SQL, stored procedures and N+1 fixes on FastAPI and PostgreSQL.",
+      "Own Level-2 support, resolving 20+ production issues a month, with GitHub Actions and Docker CI/CD.",
+      "Speed up delivery with Claude Code, custom skills, MCP connectors and plugins.",
+    ],
+  },
+  {
+    period: "Mar 2023 — Aug 2023",
+    company: "LTIMindtree",
+    place: "Pune, India",
+    role: "Graduate Engineer Trainee",
+    logo: "images/logos/ltimindtree.webp",
+    award: "Star Performer, IGNITE 2023",
+    tech: ["Angular", "HTML", "CSS", "Jest"],
+    highlights: [
+      "Built responsive Angular interfaces for enterprise web apps in an Agile/Scrum team.",
+      "Introduced automated front-end testing with Jest: 100+ unit tests and fewer regressions across releases.",
+    ],
+  },
+  {
+    period: "Aug 2022 — Feb 2023",
+    company: "Bharti Airtel",
+    place: "Gurgaon, India",
+    role: "Associate Software Developer Intern",
+    logo: "images/logos/airtel.webp",
+    tech: ["Java", "Spring Boot", "Hibernate", "Spring Security"],
+    highlights: [
+      "Developed 15+ REST APIs in Java, Spring Boot and Hibernate for ATOM, the Order Manager for Mobility.",
+      "Secured microservices with Spring Security and built a third-party vendor assessment framework.",
+    ],
+  },
+];
+
+export const stack = [
+  { group: "Languages", items: ["Python", "JavaScript", "TypeScript", "Java", "SQL"] },
+  { group: "Frameworks", items: ["React", "Node.js", "Express", "FastAPI", "Spring Boot"] },
+  { group: "AI & automation", items: ["LangGraph agents", "RAG", "Qdrant · ChromaDB", "PaddleOCR", "Ollama", "Claude Code · MCP"] },
+  { group: "Integration & data", items: ["REST · GraphQL", "Webhooks · WebSockets", "PostgreSQL", "MySQL · MongoDB", "Redis"] },
+  { group: "Cloud & ops", items: ["Google Apps Script", "GCP · AWS", "Docker", "GitHub Actions", "JWT · OAuth2"] },
+];
+
+export const education = {
+  school: "Galgotias University",
+  degree: "B.Tech, Computer Science (IoT & Intelligent Systems)",
+  years: "2019 — 2023",
+};
+
+// verify: public credential page; file: PDF in public/documents
+export const documents = [
+  { title: "IGNITE 2023 Certificate", issuer: "LTIMindtree", file: "documents/Mindtree_certificate.pdf" },
+  { title: "Cloud Architecting", issuer: "AWS Academy", file: "documents/AWS_Cloud_Architect.pdf", verify: "https://www.credly.com/go/KRej7PBF" },
+  { title: "Cloud Foundations", issuer: "AWS Academy", file: "documents/AWS_Cloud_Foundation.pdf", verify: "https://www.credly.com/go/HR2MdAiO" },
+  { title: "Data Analytics", issuer: "AWS Academy", file: "documents/AWS_Data_Analytics.pdf", verify: "https://www.credly.com/go/7ZksFjin" },
+  { title: "CCNA", issuer: "Cisco Networking Academy", file: "documents/CCNA.pdf" },
+  { title: "Cybersecurity Essentials", issuer: "Cisco Networking Academy", file: "documents/Cybersecurity.pdf" },
+  { title: "Experience Letter", issuer: "Bharti Airtel", file: "documents/airtel_internship.pdf" },
+];
+
+export const socials = [
+  { name: "GitHub", url: "https://github.com/anas7310" },
+  { name: "LinkedIn", url: "https://linkedin.com/in/anas-khan-0594471b7" },
+  { name: "X", url: "https://www.x.com/anas10051" },
+  { name: "Instagram", url: "https://www.instagram.com/anasyar_khan" },
+];
